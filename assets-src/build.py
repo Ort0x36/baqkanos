@@ -3,7 +3,7 @@ Uso: python3 assets-src/build.py   (rodar dentro de <projeto>/site)
 O _ferramentas/publicar.py troca SITE sozinho pelo domínio real da Vercel."""
 import pathlib
 HERE = pathlib.Path(__file__).resolve().parent; SITE_DIR = HERE.parent
-SITE = "https://NOME.vercel.app/"
+SITE = "https://baqkanos.vercel.app/"
 OG_VER = 1
 PREVIEW = True   # noindex enquanto for prévia
 
